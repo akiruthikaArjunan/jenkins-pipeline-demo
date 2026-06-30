@@ -1,0 +1,27 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Hello') {
+            steps {
+                echo 'Hello World'
+            }
+        }stage('build') {
+            steps {
+                echo 'build Hello World'
+            }
+        }stage('dev') {
+            steps {
+                echo 'dev Hello World'
+            }
+        }stage('test') {
+            steps {
+                echo 'Test Hello World'
+            }
+        }stage('stage') {
+            steps {
+                echo 'stage Hello World'
+            }
+        }
+    }
+}
